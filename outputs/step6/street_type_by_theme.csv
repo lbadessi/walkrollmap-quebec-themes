@@ -1,0 +1,16 @@
+city,theme_principal,highway,major,collector,minor,paths/other,none,n
+Montréal (île),autres_usagers,0,3,1,1,0,0,5
+Montréal (île),confort_personnel,0,2,2,0,1,1,6
+Montréal (île),meteo,1,1,1,1,4,0,8
+Montréal (île),navigation_connectivite,1,4,0,0,0,0,5
+Montréal (île),qualite_trottoirs,0,9,12,25,7,3,56
+Montréal (île),securite_personnelle,0,0,0,0,2,1,3
+Montréal (île),traversees,9,237,106,93,13,2,460
+Montréal (île),vitesse_volume_auto,2,9,14,26,4,1,56
+Québec (+ Lévis),autres_usagers,0,0,1,0,0,0,1
+Québec (+ Lévis),meteo,0,0,0,2,0,0,2
+Québec (+ Lévis),navigation_connectivite,0,1,0,0,0,2,3
+Québec (+ Lévis),qualite_trottoirs,1,11,5,2,3,2,24
+Québec (+ Lévis),securite_personnelle,0,1,0,1,0,0,2
+Québec (+ Lévis),traversees,8,43,17,5,0,1,74
+Québec (+ Lévis),vitesse_volume_auto,1,4,3,2,0,0,10

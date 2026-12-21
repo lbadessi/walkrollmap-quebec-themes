@@ -1,0 +1,26 @@
+# Secrets
+.env
+*.env
+
+# Raw API dumps are re-downloaded by src/step1_download.py (not republished)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/MANIFEST.json
+
+# Processed files contain raw descriptions -> not committed
+data/processed/*
+!data/processed/.gitkeep
+
+# Models, caches
+models/
+cache/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Progress page: built locally with `make site`, not published
+site/index.html
+
+# Progress page and step logs: local only
+site/

@@ -1,0 +1,14 @@
+label,agreement,step5_positives,step6_positives
+vitesse_volume_auto,0.964824120603015,70.0,69.0
+traversees,0.9547738693467337,95.0,94.0
+navigation_connectivite,0.9748743718592965,14.0,13.0
+autres_usagers,1.0,8.0,8.0
+confort_personnel,1.0,3.0,3.0
+securite_personnelle,1.0,1.0,1.0
+qualite_trottoirs,0.9748743718592965,45.0,44.0
+meteo,0.9949748743718593,23.0,24.0
+aide_mobilite,0.9949748743718593,16.0,17.0
+entretien_hiver,1.0,14.0,14.0
+conflit_usagers_vulnerables,1.0,8.0,8.0
+theme_principal,0.949748743718593,,
+point_de_vue,0.9899497487437185,,

@@ -1,0 +1,36 @@
+id,raison,cree_le
+3247,"conflit_usagers_vulnerables = 1. Livre de codes §4.3 : un conflit entre deux usagers non motorisés (piéton/vélo…) ; une piste cyclable manquante n'en est pas un. | autres_usagers = 1. Livre de codes §3.4 : le problème vient de cyclistes, trottinettes, chiens… (vérifier qu'une touche n'a pas coché la case par erreur).",2026-12-20T00:22:35
+4772,conflit_usagers_vulnerables = 1. Livre de codes §4.3 : un conflit entre deux usagers non motorisés (piéton/vélo…) ; une piste cyclable manquante n'en est pas un.,2026-12-20T00:22:35
+2178,entretien_hiver = 1 mais le texte parle de neige ou de glace et d'aucune réparation. Livre de codes 1.1 §4.2 : la neige et la glace → meteo seulement.,2026-12-20T00:22:35
+4348,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+2901,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+3428,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+1593,securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto.,2026-12-20T00:22:35
+1962,conflit_usagers_vulnerables = 1. Livre de codes §4.3 : un conflit entre deux usagers non motorisés (piéton/vélo…) ; une piste cyclable manquante n'en est pas un.,2026-12-20T00:22:35
+3061,securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto.,2026-12-20T00:22:35
+3185,securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto.,2026-12-20T00:22:35
+2286,"autres_usagers = 1. Livre de codes §3.4 : le problème vient de cyclistes, trottinettes, chiens… (vérifier qu'une touche n'a pas coché la case par erreur).",2026-12-20T00:22:35
+4200,"securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto. | autres_usagers = 1. Livre de codes §3.4 : le problème vient de cyclistes, trottinettes, chiens… (vérifier qu'une touche n'a pas coché la case par erreur).",2026-12-20T00:22:35
+1839,"autres_usagers = 1. Livre de codes §3.4 : le problème vient de cyclistes, trottinettes, chiens… (vérifier qu'une touche n'a pas coché la case par erreur).",2026-12-20T00:22:35
+3066,securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto.,2026-12-20T00:22:35
+5076,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+3073,entretien_hiver = 1 mais le texte parle de neige ou de glace et d'aucune réparation. Livre de codes 1.1 §4.2 : la neige et la glace → meteo seulement.,2026-12-20T00:22:35
+2036,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+4874,"autres_usagers = 1. Livre de codes §3.4 : le problème vient de cyclistes, trottinettes, chiens… (vérifier qu'une touche n'a pas coché la case par erreur).",2026-12-20T00:22:35
+4524,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+2226,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+2246,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+3300,"aide_mobilite = 1 mais aucune aide n'est nommée. Livre de codes §4.1 : seulement fauteuil, marchette, quadriporteur, canne, poussette, malvoyance ; « mobilité réduite », enfants ou aînés seuls → 0.",2026-12-20T00:22:35
+4120,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+3253,conflit_usagers_vulnerables = 1. Livre de codes §4.3 : un conflit entre deux usagers non motorisés (piéton/vélo…) ; une piste cyclable manquante n'en est pas un.,2026-12-20T00:22:35
+2411,securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto.,2026-12-20T00:22:35
+2228,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+2182,securite_personnelle = 1. Livre de codes §3.6 : seulement la peur des personnes ou de l'isolement ; si le risque est la circulation → traversees ou vitesse_volume_auto.,2026-12-20T00:22:35
+2087,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+2647,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+2447,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+2755,conflit_usagers_vulnerables = 1. Livre de codes §4.3 : un conflit entre deux usagers non motorisés (piéton/vélo…) ; une piste cyclable manquante n'en est pas un.,2026-12-20T00:22:35
+3194,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+3460,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+4301,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35
+2157,Une aide est nommée mais aide_mobilite = 0. Livre de codes §4.1 : vérifier si l'aide est liée au problème.,2026-12-20T00:22:35

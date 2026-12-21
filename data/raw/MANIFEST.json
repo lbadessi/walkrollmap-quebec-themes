@@ -1,0 +1,42 @@
+{
+  "downloaded_at_utc": "2026-12-16T23:47:22+00:00",
+  "crs_note": "OnMarcheOnRoule coordinates are EPSG:3857; BikeMaps are EPSG:4326.",
+  "files": [
+    {
+      "source": "OnMarcheOnRoule / WalkRollMap open API (Apache 2.0)",
+      "url": "https://onmarcheonroule.org/api/hazard?rows=5000&page=1",
+      "file": "omor_hazard_20261216.json",
+      "rows": 2285,
+      "total_count": 2285,
+      "bytes": 1199035,
+      "sha256": "1b028bde46683e7c9b6ba676da73df7d86b4c01f746a606bfe01a7ad906f3ded"
+    },
+    {
+      "source": "OnMarcheOnRoule / WalkRollMap open API (Apache 2.0)",
+      "url": "https://onmarcheonroule.org/api/amenity?rows=5000&page=1",
+      "file": "omor_amenity_20261216.json",
+      "rows": 1183,
+      "total_count": 1183,
+      "bytes": 530737,
+      "sha256": "f96f5f49647448d0278a9536e77d051c66d2959e3bf42282eab78178da6c099e"
+    },
+    {
+      "source": "OnMarcheOnRoule / WalkRollMap open API (Apache 2.0)",
+      "url": "https://onmarcheonroule.org/api/incident?rows=5000&page=1",
+      "file": "omor_incident_20261216.json",
+      "rows": 683,
+      "total_count": 683,
+      "bytes": 390980,
+      "sha256": "40033578f7b326b3620d439abd9adc7bb3b111ed60f67e5b76bf07c193ad7219"
+    },
+    {
+      "source": "BikeMaps.org public incidents",
+      "url": "https://bikemaps.org/incidents.json",
+      "file": "bikemaps_incidents_20261216.json",
+      "rows": 7043,
+      "total_count": null,
+      "bytes": 9967587,
+      "sha256": "8c63294c8d4805197da969f4c882e4afbf780f944c6c861ab479cc1f7a0055f5"
+    }
+  ]
+}

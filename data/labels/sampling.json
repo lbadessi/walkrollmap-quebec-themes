@@ -1,0 +1,69 @@
+{
+ "drawn_on": "2026-12-17",
+ "seed": 20261217,
+ "population": 2262,
+ "n_total": 300,
+ "n_test": 100,
+ "n_relabel": 50,
+ "n_per_flag": 40,
+ "n_english_target": 30,
+ "keywords": {
+  "aide_mobilite": "fauteuil|poussette|pousette|poucette|déambulat|marchette|quadriporteur|triporteur|\\bcannes?\\b|aveugle|malvoyant|non-voyant|mobilité réduite|chaise roulante|wheelchair|stroller|pram|walker|mobility (?:aid|scooter|device)|blind|visually impaired|\\bcane\\b",
+  "conflit_usagers_vulnerables": "vélo|velo\\b|cycliste|bicyclette|trottinette|patinette|planchiste|monoroue|sentier partagé|piste multi|\\bbikes?\\b|cyclist|bicycle|e-?scooter|skateboard|multi-use",
+  "entretien_hiver": "déneig|deneig|glace|glacé|glissant|verglas|gravier|gravelle|nids?[ -]de[ -]poule|fissur|soulev|travaux|chantier|entretien|effacé|en panne|\\bsnow|\\bice\\b|icy|pothole|crack|construction|maintenance|faded|gravel"
+ },
+ "flag_pools": {
+  "aide_mobilite": {
+   "pool": 51,
+   "available": 51,
+   "drawn": 40
+  },
+  "entretien_hiver": {
+   "pool": 191,
+   "available": 180,
+   "drawn": 40
+  },
+  "conflit_usagers_vulnerables": {
+   "pool": 390,
+   "available": 376,
+   "drawn": 40
+  }
+ },
+ "strata": {
+  "aléatoire:hazard|fr": 89,
+  "aléatoire:amenity|fr": 41,
+  "mot-clé:aide_mobilite": 40,
+  "mot-clé:entretien_hiver": 40,
+  "mot-clé:conflit_usagers_vulnerables": 40,
+  "aléatoire:incident|fr": 22,
+  "aléatoire:hazard|en": 18,
+  "aléatoire:amenity|en": 7,
+  "aléatoire:incident|en": 3
+ },
+ "sample_by_type_lang": {
+  "amenity|en": 7,
+  "amenity|fr": 66,
+  "hazard|en": 19,
+  "hazard|fr": 162,
+  "incident|en": 4,
+  "incident|fr": 42
+ },
+ "population_by_type_lang": {
+  "amenity|en": 15,
+  "amenity|fr": 582,
+  "hazard|en": 42,
+  "hazard|fr": 1298,
+  "incident|en": 7,
+  "incident|fr": 318
+ },
+ "keyword_hits_in_sample": {
+  "aide_mobilite": 40,
+  "conflit_usagers_vulnerables": 78,
+  "entretien_hiver": 49
+ },
+ "keyword_hits_in_test": {
+  "aide_mobilite": 13,
+  "conflit_usagers_vulnerables": 25,
+  "entretien_hiver": 15
+ }
+}

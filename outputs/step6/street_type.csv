@@ -1,0 +1,886 @@
+id,city,street_type
+19,Montréal (île),major
+30,Montréal (île),minor
+31,Montréal (île),major
+32,Montréal (île),minor
+33,Montréal (île),major
+327,Montréal (île),major
+328,Montréal (île),collector
+329,Montréal (île),collector
+334,Montréal (île),major
+335,Montréal (île),major
+336,Montréal (île),major
+337,Montréal (île),major
+338,Montréal (île),minor
+339,Montréal (île),minor
+340,Montréal (île),collector
+341,Montréal (île),major
+344,Montréal (île),major
+1194,Montréal (île),collector
+1298,Montréal (île),major
+1299,Montréal (île),major
+1300,Montréal (île),major
+1301,Montréal (île),collector
+1564,Montréal (île),collector
+1572,Montréal (île),major
+1573,Montréal (île),major
+1576,Montréal (île),major
+1588,Montréal (île),major
+1593,Montréal (île),major
+1632,Montréal (île),minor
+1643,Montréal (île),paths/other
+1646,Montréal (île),collector
+1647,Montréal (île),collector
+1701,Montréal (île),minor
+1704,Montréal (île),collector
+1705,Montréal (île),paths/other
+1707,Montréal (île),minor
+1730,Montréal (île),collector
+1791,Montréal (île),collector
+1902,Montréal (île),paths/other
+1903,Montréal (île),paths/other
+2063,Montréal (île),highway
+2072,Montréal (île),collector
+2073,Montréal (île),minor
+2074,Montréal (île),collector
+2075,Montréal (île),collector
+2076,Montréal (île),paths/other
+2077,Montréal (île),minor
+2078,Montréal (île),collector
+2079,Montréal (île),collector
+2080,Montréal (île),collector
+2081,Montréal (île),major
+2082,Montréal (île),collector
+2084,Montréal (île),minor
+2085,Montréal (île),major
+2086,Montréal (île),minor
+2087,Montréal (île),collector
+2088,Montréal (île),major
+2089,Montréal (île),collector
+2092,Montréal (île),collector
+2093,Montréal (île),collector
+2107,Montréal (île),collector
+2108,Montréal (île),collector
+2109,Montréal (île),major
+2110,Montréal (île),collector
+2111,Montréal (île),major
+2116,Montréal (île),minor
+2117,Montréal (île),minor
+2118,Montréal (île),minor
+2127,Montréal (île),paths/other
+2128,Montréal (île),minor
+2131,Montréal (île),paths/other
+2135,Montréal (île),collector
+2136,Montréal (île),major
+2137,Montréal (île),minor
+2142,Montréal (île),major
+2143,Montréal (île),major
+2206,Montréal (île),major
+2218,Montréal (île),minor
+2219,Montréal (île),collector
+2232,Montréal (île),collector
+2235,Montréal (île),collector
+2237,Montréal (île),collector
+2238,Montréal (île),major
+2239,Montréal (île),major
+2240,Montréal (île),paths/other
+2241,Montréal (île),none
+2242,Montréal (île),major
+2243,Montréal (île),major
+2244,Montréal (île),major
+2245,Montréal (île),paths/other
+2246,Montréal (île),collector
+2247,Montréal (île),major
+2248,Montréal (île),minor
+2255,Montréal (île),paths/other
+2256,Montréal (île),paths/other
+2257,Montréal (île),paths/other
+2258,Montréal (île),paths/other
+2259,Montréal (île),paths/other
+2260,Montréal (île),paths/other
+2261,Montréal (île),paths/other
+2262,Montréal (île),paths/other
+2263,Montréal (île),paths/other
+2264,Montréal (île),paths/other
+2274,Montréal (île),major
+2275,Montréal (île),major
+2404,Montréal (île),minor
+2420,Montréal (île),minor
+2422,Montréal (île),minor
+2423,Montréal (île),minor
+2430,Montréal (île),major
+2498,Montréal (île),collector
+2506,Montréal (île),highway
+2507,Montréal (île),major
+2508,Montréal (île),collector
+2512,Montréal (île),minor
+2515,Montréal (île),major
+2517,Montréal (île),major
+2518,Montréal (île),major
+2519,Montréal (île),collector
+2520,Montréal (île),collector
+2521,Montréal (île),minor
+2522,Montréal (île),minor
+2523,Montréal (île),collector
+2524,Montréal (île),collector
+2525,Montréal (île),collector
+2526,Montréal (île),minor
+2527,Montréal (île),collector
+2528,Montréal (île),minor
+2529,Montréal (île),major
+2530,Montréal (île),major
+2532,Montréal (île),collector
+2533,Montréal (île),minor
+2536,Montréal (île),major
+2537,Montréal (île),major
+2538,Montréal (île),major
+2539,Montréal (île),major
+2544,Montréal (île),major
+2546,Montréal (île),none
+2548,Montréal (île),major
+2549,Montréal (île),major
+2550,Montréal (île),major
+2551,Montréal (île),collector
+2552,Montréal (île),major
+2554,Montréal (île),minor
+2555,Montréal (île),minor
+2559,Montréal (île),minor
+2560,Montréal (île),collector
+2562,Montréal (île),major
+2563,Montréal (île),major
+2565,Montréal (île),major
+2566,Montréal (île),major
+2567,Montréal (île),collector
+2568,Montréal (île),major
+2569,Montréal (île),major
+2571,Montréal (île),collector
+2572,Montréal (île),major
+2573,Montréal (île),major
+2575,Montréal (île),major
+2576,Montréal (île),highway
+2577,Montréal (île),major
+2581,Montréal (île),major
+2582,Montréal (île),major
+2583,Montréal (île),collector
+2584,Montréal (île),major
+2586,Montréal (île),minor
+2589,Montréal (île),minor
+2590,Montréal (île),major
+2591,Montréal (île),major
+2592,Montréal (île),major
+2593,Montréal (île),major
+2594,Montréal (île),minor
+2597,Montréal (île),minor
+2599,Montréal (île),minor
+2600,Montréal (île),major
+2601,Montréal (île),collector
+2602,Montréal (île),collector
+2604,Montréal (île),collector
+2605,Montréal (île),major
+2606,Montréal (île),minor
+2608,Montréal (île),major
+2609,Montréal (île),major
+2610,Montréal (île),minor
+2611,Montréal (île),collector
+2612,Montréal (île),minor
+2613,Montréal (île),minor
+2614,Montréal (île),minor
+2615,Montréal (île),major
+2616,Montréal (île),paths/other
+2617,Montréal (île),minor
+2619,Montréal (île),minor
+2622,Montréal (île),collector
+2623,Montréal (île),minor
+2624,Montréal (île),collector
+2625,Montréal (île),major
+2626,Montréal (île),collector
+2627,Montréal (île),minor
+2629,Montréal (île),none
+2632,Montréal (île),collector
+2633,Montréal (île),collector
+2636,Montréal (île),minor
+2641,Montréal (île),major
+2642,Montréal (île),collector
+2643,Montréal (île),major
+2646,Montréal (île),collector
+2648,Montréal (île),collector
+2649,Montréal (île),collector
+2651,Montréal (île),major
+2653,Montréal (île),major
+2654,Montréal (île),minor
+2655,Montréal (île),paths/other
+2657,Montréal (île),minor
+2658,Montréal (île),collector
+2659,Montréal (île),major
+2663,Montréal (île),major
+2664,Montréal (île),collector
+2665,Montréal (île),collector
+2668,Montréal (île),none
+2669,Montréal (île),minor
+2670,Montréal (île),collector
+2671,Montréal (île),minor
+2672,Montréal (île),minor
+2674,Montréal (île),collector
+2676,Montréal (île),major
+2677,Montréal (île),collector
+2678,Montréal (île),minor
+2679,Montréal (île),minor
+2680,Montréal (île),major
+2681,Montréal (île),minor
+2682,Montréal (île),minor
+2684,Montréal (île),minor
+2685,Montréal (île),major
+2688,Montréal (île),paths/other
+2689,Montréal (île),major
+2691,Montréal (île),minor
+2692,Montréal (île),minor
+2693,Montréal (île),minor
+2694,Montréal (île),minor
+2695,Montréal (île),major
+2696,Montréal (île),major
+2697,Montréal (île),major
+2699,Montréal (île),major
+2700,Montréal (île),major
+2701,Montréal (île),major
+2702,Montréal (île),collector
+2705,Montréal (île),major
+2708,Montréal (île),major
+2709,Montréal (île),major
+2711,Montréal (île),collector
+2712,Montréal (île),collector
+2713,Montréal (île),major
+2714,Montréal (île),minor
+2715,Montréal (île),collector
+2716,Montréal (île),major
+2717,Montréal (île),minor
+2718,Montréal (île),collector
+2719,Montréal (île),major
+2721,Montréal (île),collector
+2723,Montréal (île),minor
+2728,Montréal (île),minor
+2729,Montréal (île),major
+2731,Montréal (île),major
+2733,Montréal (île),minor
+2734,Montréal (île),paths/other
+2736,Montréal (île),collector
+2740,Montréal (île),major
+2742,Montréal (île),none
+2743,Montréal (île),minor
+2744,Montréal (île),minor
+2748,Montréal (île),minor
+2751,Montréal (île),minor
+2752,Montréal (île),collector
+2754,Montréal (île),major
+2755,Montréal (île),major
+2757,Montréal (île),paths/other
+2758,Montréal (île),minor
+2760,Montréal (île),minor
+2761,Montréal (île),collector
+2762,Montréal (île),paths/other
+2763,Montréal (île),minor
+2765,Montréal (île),major
+2768,Montréal (île),collector
+2769,Montréal (île),collector
+2771,Montréal (île),minor
+2772,Montréal (île),major
+2773,Montréal (île),major
+2775,Montréal (île),minor
+2776,Montréal (île),minor
+2777,Montréal (île),collector
+2778,Montréal (île),minor
+2779,Montréal (île),paths/other
+2781,Montréal (île),highway
+2782,Montréal (île),major
+2784,Montréal (île),collector
+2785,Montréal (île),minor
+2789,Montréal (île),minor
+2790,Montréal (île),minor
+2791,Montréal (île),minor
+2793,Montréal (île),minor
+2794,Montréal (île),minor
+2795,Montréal (île),minor
+2797,Montréal (île),major
+2798,Montréal (île),major
+2799,Montréal (île),minor
+2800,Montréal (île),collector
+2801,Montréal (île),major
+2803,Montréal (île),collector
+2804,Montréal (île),major
+2805,Montréal (île),collector
+2807,Montréal (île),major
+2808,Montréal (île),major
+2809,Montréal (île),major
+2812,Montréal (île),major
+2813,Montréal (île),minor
+2815,Montréal (île),minor
+2819,Montréal (île),major
+2823,Montréal (île),minor
+2824,Montréal (île),major
+2825,Montréal (île),collector
+2828,Montréal (île),major
+2830,Montréal (île),major
+2832,Montréal (île),major
+2833,Montréal (île),minor
+2835,Montréal (île),major
+2837,Montréal (île),collector
+2840,Montréal (île),major
+2842,Montréal (île),collector
+2843,Montréal (île),major
+2844,Montréal (île),minor
+2846,Montréal (île),major
+2847,Montréal (île),major
+2848,Montréal (île),major
+2851,Montréal (île),minor
+2853,Montréal (île),major
+2854,Montréal (île),major
+2857,Montréal (île),highway
+2859,Montréal (île),major
+2860,Montréal (île),major
+2861,Montréal (île),major
+2863,Montréal (île),collector
+2864,Montréal (île),highway
+2865,Montréal (île),major
+2867,Montréal (île),minor
+2868,Montréal (île),major
+2870,Montréal (île),collector
+2871,Montréal (île),highway
+2872,Montréal (île),major
+2873,Montréal (île),major
+2875,Montréal (île),collector
+2876,Montréal (île),collector
+2878,Montréal (île),minor
+2879,Montréal (île),minor
+2880,Montréal (île),major
+2881,Montréal (île),major
+2882,Montréal (île),minor
+2884,Montréal (île),minor
+2885,Montréal (île),major
+2886,Montréal (île),collector
+2889,Montréal (île),minor
+2890,Montréal (île),minor
+2891,Montréal (île),major
+2892,Montréal (île),collector
+2895,Montréal (île),major
+2896,Montréal (île),collector
+2898,Montréal (île),collector
+2901,Montréal (île),collector
+2902,Montréal (île),major
+2903,Montréal (île),minor
+2904,Montréal (île),major
+2906,Montréal (île),minor
+2909,Montréal (île),collector
+2911,Montréal (île),minor
+2912,Montréal (île),major
+2913,Montréal (île),major
+2914,Montréal (île),collector
+2915,Montréal (île),major
+2917,Montréal (île),paths/other
+2919,Montréal (île),collector
+2920,Montréal (île),major
+2921,Montréal (île),minor
+2922,Montréal (île),minor
+2923,Montréal (île),major
+2924,Montréal (île),collector
+2925,Montréal (île),minor
+2926,Montréal (île),paths/other
+2928,Montréal (île),major
+2930,Montréal (île),collector
+2931,Montréal (île),none
+2932,Montréal (île),collector
+2933,Montréal (île),minor
+2935,Montréal (île),major
+2936,Montréal (île),major
+2937,Montréal (île),minor
+2940,Montréal (île),minor
+2942,Montréal (île),minor
+2944,Montréal (île),minor
+2945,Montréal (île),collector
+2947,Montréal (île),minor
+2950,Montréal (île),highway
+2951,Montréal (île),major
+2953,Montréal (île),major
+2954,Montréal (île),collector
+2956,Montréal (île),major
+2965,Montréal (île),major
+2969,Montréal (île),major
+2971,Montréal (île),collector
+2975,Montréal (île),collector
+2976,Montréal (île),collector
+2979,Montréal (île),collector
+2980,Montréal (île),minor
+2981,Montréal (île),collector
+2985,Montréal (île),minor
+2986,Montréal (île),paths/other
+2987,Montréal (île),minor
+2990,Montréal (île),minor
+2996,Montréal (île),major
+2999,Montréal (île),major
+3000,Montréal (île),major
+3001,Montréal (île),minor
+3003,Montréal (île),major
+3004,Montréal (île),collector
+3005,Montréal (île),none
+3006,Montréal (île),major
+3007,Montréal (île),major
+3008,Montréal (île),major
+3010,Montréal (île),minor
+3011,Montréal (île),major
+3014,Montréal (île),minor
+3015,Montréal (île),major
+3017,Montréal (île),minor
+3018,Montréal (île),major
+3020,Montréal (île),minor
+3022,Montréal (île),major
+3024,Montréal (île),major
+3025,Montréal (île),collector
+3026,Montréal (île),minor
+3027,Montréal (île),minor
+3029,Montréal (île),collector
+3031,Montréal (île),major
+3032,Montréal (île),major
+3033,Montréal (île),major
+3034,Montréal (île),collector
+3038,Montréal (île),minor
+3039,Montréal (île),collector
+3041,Montréal (île),major
+3046,Montréal (île),major
+3049,Montréal (île),paths/other
+3050,Montréal (île),collector
+3051,Montréal (île),major
+3054,Montréal (île),collector
+3056,Montréal (île),minor
+3058,Montréal (île),minor
+3059,Montréal (île),collector
+3061,Montréal (île),major
+3062,Montréal (île),collector
+3063,Montréal (île),minor
+3064,Montréal (île),collector
+3065,Montréal (île),minor
+3066,Montréal (île),minor
+3067,Montréal (île),minor
+3068,Montréal (île),minor
+3069,Montréal (île),minor
+3070,Montréal (île),minor
+3071,Montréal (île),minor
+3072,Montréal (île),major
+3073,Montréal (île),collector
+3075,Montréal (île),collector
+3077,Montréal (île),paths/other
+3079,Montréal (île),collector
+3080,Montréal (île),collector
+3082,Montréal (île),major
+3083,Montréal (île),highway
+3084,Montréal (île),minor
+3089,Montréal (île),major
+3090,Montréal (île),highway
+3091,Montréal (île),collector
+3093,Montréal (île),collector
+3098,Montréal (île),minor
+3099,Montréal (île),minor
+3100,Montréal (île),major
+3101,Montréal (île),major
+3106,Montréal (île),highway
+3108,Montréal (île),collector
+3109,Montréal (île),major
+3110,Montréal (île),collector
+3111,Montréal (île),major
+3112,Montréal (île),minor
+3113,Montréal (île),major
+3114,Montréal (île),major
+3115,Montréal (île),major
+3116,Montréal (île),major
+3117,Montréal (île),major
+3118,Montréal (île),major
+3119,Montréal (île),collector
+3120,Montréal (île),minor
+3121,Montréal (île),minor
+3122,Montréal (île),minor
+3123,Montréal (île),major
+3124,Montréal (île),minor
+3126,Montréal (île),collector
+3127,Montréal (île),collector
+3128,Montréal (île),major
+3129,Montréal (île),major
+3130,Montréal (île),collector
+3131,Montréal (île),minor
+3133,Montréal (île),collector
+3139,Montréal (île),major
+3140,Montréal (île),major
+3141,Montréal (île),minor
+3142,Montréal (île),major
+3143,Montréal (île),major
+3146,Montréal (île),minor
+3148,Montréal (île),minor
+3149,Montréal (île),major
+3150,Montréal (île),major
+3152,Montréal (île),paths/other
+3155,Montréal (île),major
+3156,Montréal (île),collector
+3163,Montréal (île),major
+3164,Montréal (île),major
+3165,Montréal (île),collector
+3166,Montréal (île),major
+3167,Montréal (île),major
+3168,Montréal (île),minor
+3169,Montréal (île),paths/other
+3170,Montréal (île),major
+3171,Montréal (île),collector
+3172,Montréal (île),major
+3173,Montréal (île),major
+3175,Montréal (île),collector
+3177,Montréal (île),minor
+3178,Montréal (île),minor
+3179,Montréal (île),minor
+3180,Montréal (île),major
+3181,Montréal (île),major
+3182,Montréal (île),collector
+3183,Montréal (île),minor
+3184,Montréal (île),major
+3187,Montréal (île),minor
+3188,Montréal (île),major
+3189,Montréal (île),major
+3190,Montréal (île),major
+3192,Montréal (île),major
+3194,Montréal (île),major
+3195,Montréal (île),major
+3199,Montréal (île),major
+3201,Montréal (île),collector
+3206,Montréal (île),paths/other
+3218,Montréal (île),collector
+3219,Montréal (île),collector
+3220,Montréal (île),major
+3221,Montréal (île),none
+3222,Montréal (île),collector
+3223,Montréal (île),collector
+3224,Montréal (île),major
+3225,Montréal (île),collector
+3226,Montréal (île),major
+3227,Montréal (île),major
+3228,Montréal (île),paths/other
+3231,Montréal (île),major
+3232,Montréal (île),minor
+3233,Montréal (île),major
+3234,Montréal (île),minor
+3236,Montréal (île),major
+3237,Montréal (île),major
+3238,Montréal (île),minor
+3239,Montréal (île),major
+3242,Montréal (île),major
+3243,Montréal (île),minor
+3244,Montréal (île),major
+3246,Montréal (île),major
+3267,Montréal (île),major
+3268,Montréal (île),collector
+3269,Montréal (île),minor
+3272,Montréal (île),collector
+3276,Montréal (île),minor
+3277,Montréal (île),minor
+3278,Montréal (île),minor
+3279,Montréal (île),minor
+3292,Montréal (île),minor
+3296,Montréal (île),minor
+3297,Montréal (île),minor
+3299,Montréal (île),collector
+3301,Montréal (île),minor
+3308,Montréal (île),major
+3310,Montréal (île),major
+3316,Montréal (île),collector
+3317,Montréal (île),major
+3318,Montréal (île),major
+3319,Montréal (île),collector
+3320,Montréal (île),collector
+3328,Montréal (île),minor
+3355,Montréal (île),major
+3358,Montréal (île),major
+3359,Montréal (île),minor
+3360,Montréal (île),collector
+3362,Montréal (île),major
+3371,Montréal (île),collector
+3375,Montréal (île),major
+3376,Montréal (île),minor
+3383,Montréal (île),major
+3384,Montréal (île),major
+3385,Montréal (île),major
+3386,Montréal (île),minor
+3395,Montréal (île),major
+3396,Montréal (île),major
+3397,Montréal (île),minor
+3398,Montréal (île),highway
+3404,Montréal (île),minor
+3405,Montréal (île),collector
+3406,Montréal (île),collector
+3407,Montréal (île),minor
+3408,Montréal (île),major
+3409,Montréal (île),minor
+3411,Montréal (île),minor
+3412,Montréal (île),minor
+3413,Montréal (île),major
+3415,Montréal (île),none
+3416,Montréal (île),minor
+3421,Montréal (île),minor
+3423,Montréal (île),collector
+3424,Montréal (île),collector
+3426,Montréal (île),minor
+3428,Montréal (île),minor
+3442,Montréal (île),major
+3450,Montréal (île),major
+3456,Montréal (île),minor
+3464,Montréal (île),collector
+3467,Montréal (île),major
+3468,Montréal (île),major
+3477,Montréal (île),collector
+3489,Montréal (île),minor
+3490,Montréal (île),minor
+3520,Montréal (île),major
+3521,Montréal (île),major
+3522,Montréal (île),major
+3525,Montréal (île),minor
+3526,Montréal (île),minor
+3528,Montréal (île),major
+3549,Montréal (île),minor
+3592,Montréal (île),major
+3661,Montréal (île),highway
+3664,Montréal (île),minor
+3665,Montréal (île),major
+3680,Montréal (île),paths/other
+3681,Montréal (île),collector
+3682,Montréal (île),collector
+3683,Montréal (île),collector
+3708,Montréal (île),major
+3713,Montréal (île),minor
+3714,Montréal (île),minor
+3763,Montréal (île),minor
+3764,Montréal (île),minor
+3781,Montréal (île),major
+3782,Montréal (île),major
+3858,Montréal (île),collector
+3939,Montréal (île),minor
+4032,Montréal (île),major
+4036,Montréal (île),major
+4037,Montréal (île),major
+4038,Montréal (île),minor
+4039,Montréal (île),minor
+4040,Montréal (île),minor
+4042,Montréal (île),major
+4046,Montréal (île),major
+4072,Montréal (île),major
+4075,Montréal (île),major
+4076,Montréal (île),major
+4083,Montréal (île),major
+4084,Montréal (île),minor
+4085,Montréal (île),major
+4117,Montréal (île),collector
+4118,Montréal (île),major
+4124,Montréal (île),major
+4125,Montréal (île),major
+4154,Montréal (île),major
+4195,Montréal (île),collector
+4213,Montréal (île),collector
+4248,Montréal (île),major
+4261,Montréal (île),major
+4262,Montréal (île),major
+4368,Montréal (île),minor
+4380,Montréal (île),major
+4381,Montréal (île),major
+4382,Montréal (île),major
+4383,Montréal (île),major
+4384,Montréal (île),major
+4386,Montréal (île),none
+4387,Montréal (île),major
+4388,Montréal (île),major
+4389,Montréal (île),collector
+4405,Montréal (île),collector
+4410,Montréal (île),collector
+4411,Montréal (île),collector
+4548,Montréal (île),major
+4568,Montréal (île),collector
+4574,Montréal (île),major
+4575,Montréal (île),major
+4576,Montréal (île),major
+4577,Montréal (île),major
+4578,Montréal (île),major
+4579,Montréal (île),minor
+4586,Montréal (île),minor
+4592,Montréal (île),major
+4599,Montréal (île),major
+4600,Montréal (île),major
+4601,Montréal (île),major
+4602,Montréal (île),minor
+4603,Montréal (île),paths/other
+4604,Montréal (île),major
+4623,Montréal (île),major
+4624,Montréal (île),major
+4643,Montréal (île),major
+4644,Montréal (île),major
+4645,Montréal (île),major
+4646,Montréal (île),minor
+4652,Montréal (île),collector
+4653,Montréal (île),minor
+4655,Montréal (île),collector
+4657,Montréal (île),major
+4658,Montréal (île),major
+4663,Montréal (île),major
+4664,Montréal (île),major
+4666,Montréal (île),major
+4669,Montréal (île),major
+4670,Montréal (île),paths/other
+4674,Montréal (île),major
+4677,Montréal (île),paths/other
+4678,Montréal (île),collector
+4679,Montréal (île),collector
+4680,Montréal (île),collector
+4681,Montréal (île),collector
+4690,Montréal (île),major
+4691,Montréal (île),paths/other
+4692,Montréal (île),major
+4694,Montréal (île),major
+4695,Montréal (île),major
+4696,Montréal (île),major
+4734,Montréal (île),major
+4777,Montréal (île),major
+4781,Montréal (île),collector
+4783,Montréal (île),major
+4790,Montréal (île),minor
+4791,Montréal (île),major
+4827,Montréal (île),minor
+4829,Montréal (île),major
+4840,Montréal (île),major
+4841,Montréal (île),major
+4842,Montréal (île),paths/other
+4843,Montréal (île),major
+4844,Montréal (île),minor
+4845,Montréal (île),minor
+4846,Montréal (île),paths/other
+4879,Montréal (île),major
+4951,Montréal (île),major
+5054,Montréal (île),collector
+5131,Montréal (île),minor
+1574,Québec (+ Lévis),major
+1575,Québec (+ Lévis),collector
+1585,Québec (+ Lévis),minor
+1694,Québec (+ Lévis),major
+1710,Québec (+ Lévis),collector
+1728,Québec (+ Lévis),major
+1798,Québec (+ Lévis),collector
+1799,Québec (+ Lévis),major
+1800,Québec (+ Lévis),major
+1801,Québec (+ Lévis),major
+1802,Québec (+ Lévis),major
+1803,Québec (+ Lévis),major
+1804,Québec (+ Lévis),collector
+1805,Québec (+ Lévis),collector
+1806,Québec (+ Lévis),major
+1807,Québec (+ Lévis),collector
+1808,Québec (+ Lévis),collector
+1809,Québec (+ Lévis),collector
+1810,Québec (+ Lévis),major
+1811,Québec (+ Lévis),major
+1812,Québec (+ Lévis),major
+1813,Québec (+ Lévis),highway
+1814,Québec (+ Lévis),major
+1815,Québec (+ Lévis),collector
+1816,Québec (+ Lévis),highway
+1817,Québec (+ Lévis),major
+1818,Québec (+ Lévis),collector
+1819,Québec (+ Lévis),major
+1820,Québec (+ Lévis),major
+1832,Québec (+ Lévis),major
+2389,Québec (+ Lévis),major
+2390,Québec (+ Lévis),collector
+2391,Québec (+ Lévis),minor
+2392,Québec (+ Lévis),collector
+2393,Québec (+ Lévis),collector
+2394,Québec (+ Lévis),major
+2395,Québec (+ Lévis),major
+2396,Québec (+ Lévis),major
+2409,Québec (+ Lévis),major
+2463,Québec (+ Lévis),collector
+2465,Québec (+ Lévis),paths/other
+2466,Québec (+ Lévis),none
+2489,Québec (+ Lévis),major
+2490,Québec (+ Lévis),highway
+2491,Québec (+ Lévis),major
+2492,Québec (+ Lévis),highway
+2504,Québec (+ Lévis),major
+2509,Québec (+ Lévis),none
+2541,Québec (+ Lévis),collector
+2556,Québec (+ Lévis),collector
+2578,Québec (+ Lévis),collector
+2603,Québec (+ Lévis),collector
+2621,Québec (+ Lévis),major
+2628,Québec (+ Lévis),major
+2647,Québec (+ Lévis),major
+2661,Québec (+ Lévis),major
+2673,Québec (+ Lévis),collector
+2687,Québec (+ Lévis),major
+2704,Québec (+ Lévis),collector
+2730,Québec (+ Lévis),major
+2753,Québec (+ Lévis),collector
+2759,Québec (+ Lévis),collector
+2766,Québec (+ Lévis),minor
+2774,Québec (+ Lévis),none
+2814,Québec (+ Lévis),major
+2817,Québec (+ Lévis),major
+2827,Québec (+ Lévis),major
+2831,Québec (+ Lévis),major
+2838,Québec (+ Lévis),major
+2849,Québec (+ Lévis),major
+2862,Québec (+ Lévis),major
+2900,Québec (+ Lévis),major
+2927,Québec (+ Lévis),major
+2929,Québec (+ Lévis),paths/other
+2934,Québec (+ Lévis),major
+2962,Québec (+ Lévis),minor
+2970,Québec (+ Lévis),highway
+2974,Québec (+ Lévis),highway
+3074,Québec (+ Lévis),major
+3076,Québec (+ Lévis),major
+3078,Québec (+ Lévis),major
+3081,Québec (+ Lévis),minor
+3088,Québec (+ Lévis),major
+3092,Québec (+ Lévis),minor
+3102,Québec (+ Lévis),minor
+3103,Québec (+ Lévis),highway
+3107,Québec (+ Lévis),minor
+3125,Québec (+ Lévis),collector
+3132,Québec (+ Lévis),major
+3134,Québec (+ Lévis),highway
+3135,Québec (+ Lévis),highway
+3136,Québec (+ Lévis),collector
+3137,Québec (+ Lévis),major
+3138,Québec (+ Lévis),major
+3144,Québec (+ Lévis),major
+3145,Québec (+ Lévis),major
+3147,Québec (+ Lévis),major
+3151,Québec (+ Lévis),major
+3153,Québec (+ Lévis),major
+3157,Québec (+ Lévis),minor
+3159,Québec (+ Lévis),minor
+3367,Québec (+ Lévis),major
+3368,Québec (+ Lévis),major
+3369,Québec (+ Lévis),major
+3370,Québec (+ Lévis),major
+3372,Québec (+ Lévis),minor
+3373,Québec (+ Lévis),major
+3374,Québec (+ Lévis),collector
+3393,Québec (+ Lévis),highway
+3427,Québec (+ Lévis),major
+3458,Québec (+ Lévis),major
+3488,Québec (+ Lévis),major
+3527,Québec (+ Lévis),collector
+3529,Québec (+ Lévis),collector
+3546,Québec (+ Lévis),minor
+4239,Québec (+ Lévis),paths/other
+4544,Québec (+ Lévis),major
+4547,Québec (+ Lévis),highway
+4676,Québec (+ Lévis),collector
+4682,Québec (+ Lévis),collector
+4697,Québec (+ Lévis),minor
+4749,Québec (+ Lévis),minor
+4750,Québec (+ Lévis),collector
+4752,Québec (+ Lévis),none
+4763,Québec (+ Lévis),none
+4785,Québec (+ Lévis),major
+4804,Québec (+ Lévis),paths/other
+4826,Québec (+ Lévis),major
+4833,Québec (+ Lévis),major

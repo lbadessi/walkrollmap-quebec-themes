@@ -1,0 +1,7 @@
+gold,aucun,autres_usagers,meteo,navigation_connectivite,qualite_trottoirs,traversees,vitesse_volume_auto
+autres_usagers,0,0,0,0,1,0,0
+meteo,0,0,1,0,0,1,0
+navigation_connectivite,0,0,0,0,3,3,2
+qualite_trottoirs,1,1,1,1,7,1,1
+traversees,1,0,0,0,0,15,4
+vitesse_volume_auto,1,0,1,0,1,8,17

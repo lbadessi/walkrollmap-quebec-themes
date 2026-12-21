@@ -1,0 +1,44 @@
+id,champ,ancien,nouveau,groupe,raison,approuve_par,approuve_le
+4348,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+2901,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+3428,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+5076,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+4524,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+2246,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+3300,aide_mobilite,1,0,A,"aucune aide nommée (enfants, aînés ou bancs) ; décision du 2026-12-17",Salmane,2026-12-20
+2036,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+2226,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+2228,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+2087,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+3194,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+3460,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+2157,aide_mobilite,0,1,A,"poussette, triporteur ou fauteuil nommé et touché par le problème (§4.1)",Salmane,2026-12-20
+2178,entretien_hiver,1,0,A,neige seulement ; livre de codes 1.1,Salmane,2026-12-20
+3073,entretien_hiver,1,0,A,neige seulement ; livre de codes 1.1,Salmane,2026-12-20
+4772,conflit_usagers_vulnerables,1,0,A,"piste ou route cyclable manquante, pas de conflit entre usagers (§4.3)",Salmane,2026-12-20
+1962,conflit_usagers_vulnerables,1,0,A,"piste ou route cyclable manquante, pas de conflit entre usagers (§4.3)",Salmane,2026-12-20
+1593,securite_personnelle,1,0,A,"le risque est la circulation ou la surface, pas la peur des personnes (§3.6)",Salmane,2026-12-20
+3061,securite_personnelle,1,0,A,"le risque est la circulation ou la surface, pas la peur des personnes (§3.6)",Salmane,2026-12-20
+3185,securite_personnelle,1,0,A,"le risque est la circulation ou la surface, pas la peur des personnes (§3.6)",Salmane,2026-12-20
+4200,securite_personnelle,1,0,A,"le risque est la circulation ou la surface, pas la peur des personnes (§3.6)",Salmane,2026-12-20
+3066,securite_personnelle,1,0,A,"le risque est la circulation ou la surface, pas la peur des personnes (§3.6)",Salmane,2026-12-20
+2182,securite_personnelle,1,0,A,"le risque est la circulation ou la surface, pas la peur des personnes (§3.6)",Salmane,2026-12-20
+2286,autres_usagers,1,0,A,aucun autre usager n'est la cause du problème (§3.4),Salmane,2026-12-20
+4200,autres_usagers,1,0,A,aucun autre usager n'est la cause du problème (§3.4),Salmane,2026-12-20
+1839,autres_usagers,1,0,A,aucun autre usager n'est la cause du problème (§3.4),Salmane,2026-12-20
+4874,autres_usagers,1,0,A,aucun autre usager n'est la cause du problème (§3.4),Salmane,2026-12-20
+1593,theme_principal,securite_personnelle,navigation_connectivite,B,nouveau thème principal après retrait de securite_personnelle,Salmane,2026-12-20
+1593,entretien_hiver,0,1,B,travaux (§4.2),Salmane,2026-12-20
+3061,theme_principal,securite_personnelle,meteo,B,nouveau thème principal : neige sur la traversée,Salmane,2026-12-20
+3185,theme_principal,securite_personnelle,vitesse_volume_auto,B,nouveau thème principal : circulation sur l'accotement,Salmane,2026-12-20
+2182,meteo,0,1,B,glace dans le tunnel,Salmane,2026-12-20
+2182,theme_principal,qualite_trottoirs,meteo,B,le problème est le déglaçage,Salmane,2026-12-20
+4200,vitesse_volume_auto,0,1,B,danger de la circulation sur la route 117,Salmane,2026-12-20
+4200,theme_principal,securite_personnelle,vitesse_volume_auto,B,nouveau thème principal,Salmane,2026-12-20
+1839,theme_principal,autres_usagers,aucun,B,aucun thème ne s'applique (idée de quai),Salmane,2026-12-20
+4874,entretien_hiver,1,0,B,erreur probable : rien sur l'entretien,Salmane,2026-12-20
+4874,traversees,0,1,B,visibilité des piétons,Salmane,2026-12-20
+4874,theme_principal,autres_usagers,traversees,B,nouveau thème principal,Salmane,2026-12-20
+3253,autres_usagers,0,1,B,cyclistes rapides sur le sentier ; exemple du livre de codes §3.4,Salmane,2026-12-20
+3253,theme_principal,traversees,autres_usagers,B,le problème est le conflit avec les cyclistes,Salmane,2026-12-20
+2755,autres_usagers,0,1,B,les cyclistes coupent le chemin aux piétons,Salmane,2026-12-20
